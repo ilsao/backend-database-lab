@@ -1,9 +1,11 @@
 package main
 
 import (
+	"database-training/databaseutil"
+	"net/http"
+
 	handlerutil "github.com/NYCU-SDC/summer/pkg/handler"
 	"go.uber.org/zap"
-	"net/http"
 )
 
 func healthz(w http.ResponseWriter, r *http.Request) {
